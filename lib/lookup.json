@@ -36,7 +36,10 @@
   "JSONStream": {
     "prefix": "v",
     "skip": "win32",
-    "maintainers": "dominictarr"
+    "maintainers": "dominictarr",
+    "envVar": {
+      "npm_config_allow_git": "all"
+    }
   },
   "ava": {
     "prefix": "v",
@@ -198,7 +201,7 @@
     "prefix": "v",
     "flaky": ["ppc", "rhel"],
     "skip": ["win32", "darwin"],
-    "maintainers": "contra"
+    "maintainers": ["yocontra", "phated"]
   },
   "iconv": {
     "prefix": "v",
