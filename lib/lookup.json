@@ -211,7 +211,7 @@
   "import-in-the-middle": {
     "prefix": "v",
     "skip": "win32",
-    "maintainers": ["bengl", "Qard"]
+    "maintainers": ["bengl", "BridgeAR"]
   },
   "inherits": {
     "prefix": "v",
