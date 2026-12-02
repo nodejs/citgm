@@ -36,9 +36,11 @@ jobs:
           - ubuntu-latest
           - windows-latest
         node-version:
-          - 22.x
-          - 24.x
-          - 26.x
+          - 22
+          - 24
+          - 26
+          - 27
+          - 28-nightly
 
     runs-on: ${{ matrix.os }}
 
@@ -54,6 +56,8 @@ jobs:
         uses: actions/setup-node@v7
         with:
           node-version: ${{ matrix.node-version }}
+          check-latest: true
+          allow-alpha: true
 
       - name: Install packages
         run: npm ci
