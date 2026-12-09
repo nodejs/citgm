@@ -36,7 +36,10 @@
   "JSONStream": {
     "prefix": "v",
     "skip": "win32",
-    "maintainers": "dominictarr"
+    "maintainers": "dominictarr",
+    "envVar": {
+      "npm_config_allow_git": "all"
+    }
   },
   "ava": {
     "prefix": "v",
@@ -207,7 +210,7 @@
   "import-in-the-middle": {
     "prefix": "v",
     "skip": "win32",
-    "maintainers": ["bengl", "Qard"]
+    "maintainers": ["bengl", "BridgeAR"]
   },
   "inherits": {
     "prefix": "v",
@@ -311,6 +314,7 @@
     "maintainers": ["wesleytodd", "UlisesGascon", "Phillip9587"]
   },
   "path-to-regexp": {
+    "envVar": { "CITGM": true },
     "prefix": "v",
     "maintainers": "blakeembrey",
     "skip": ["aix"]
