@@ -138,7 +138,7 @@
   "eslint": {
     "prefix": "v",
     "expectFail": "fips",
-    "skip": "aix",
+    "skip": ["aix", "win32"],
     "maintainers": ["nzakas", "fasttime", "mdjermanovic"],
     "comment": "Skipped because libX11 is required for headless Chrome"
   },
