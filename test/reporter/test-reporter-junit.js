@@ -5,7 +5,6 @@ import { fileURLToPath } from 'url';
 import { promisify } from 'util';
 
 import tap from 'tap';
-import _ from 'lodash';
 import xml2js from 'xml2js';
 
 import junitReporter from '../../lib/reporter/junit.js';
@@ -71,11 +70,7 @@ test('reporter.junit(): passing', (t) => {
   }
 
   junitReporter(logger, passingInput);
-  t.equal(
-    output,
-    passingExpected,
-    'we should get expected output when all' + ' modules pass'
-  );
+  t.equal(output, passingExpected);
   t.end();
 });
 
@@ -87,18 +82,18 @@ test('reporter.junit(): bad output', (t) => {
     output += '\n';
   }
 
-  const corruptXml = _.cloneDeep(passingInput);
+  const corruptXml = structuredClone(passingInput);
   corruptXml[0].testOutput = badOutput;
-  const corruptXmlToo = _.cloneDeep(passingInput);
+  const corruptXmlToo = structuredClone(passingInput);
   corruptXmlToo[0].testOutput = badOutputToo;
 
   t.doesNotThrow(() => {
     junitReporter(logger, corruptXml);
-  }, 'parsing bad data should not throw');
+  });
 
   t.doesNotThrow(() => {
     junitReporter(logger, corruptXmlToo);
-  }, 'parsing bad data should not throw');
+  });
 
   t.ok(output);
 });
@@ -112,8 +107,7 @@ test('reporter.junit(): failing', (t) => {
   }
 
   junitReporter(logger, failingInput);
-  t.equal(output, failingExpected),
-    'we should get the expected output when a' + ' module fails';
+  t.equal(output, failingExpected);
   t.end();
 });
 
@@ -127,19 +121,14 @@ test('reporter.junit(): parser', async (t) => {
 
   junitReporter(logger, failingInput);
   const result = await parseString(output);
-  t.same(
-    result,
-    junitParserExpected,
-    'we should get the expected output when a module fails'
-  );
+  t.same(result, junitParserExpected);
 });
 
 test('reporter.junit(): write to disk', (t) => {
   t.plan(1);
   junitReporter(outputFile, passingInput);
   const expected = readFileSync(outputFile, 'utf8');
-  t.equal(expected, passingExpected),
-    'the file on disk should match the' + ' expected output';
+  t.equal(expected, passingExpected);
   t.end();
 });
 
@@ -149,8 +138,7 @@ test('reporter.junit(): append to disk', (t) => {
   writeFileSync(outputFileAppend, appendStartFile);
   junitReporter(outputFileAppend, passingInput, true);
   const expected = readFileSync(outputFileAppend, 'utf-8');
-  t.equal(expected, passingExpectedAppend),
-    'the file on disk should match the' + ' expected output';
+  t.equal(expected, passingExpectedAppend);
   t.end();
 });
 

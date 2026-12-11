@@ -1,6 +1,6 @@
 {
   "name": "citgm",
-  "version": "9.3.0",
+  "version": "10.0.4",
   "description": "The Canary in the Goldmine",
   "homepage": "https://nodejs.org",
   "preferGlobal": true,
@@ -12,12 +12,13 @@
   },
   "files": [
     "bin",
-    "lib"
+    "lib",
+    "npm-shrinkwrap.json"
   ],
   "scripts": {
     "lint": "npm run lint:eslint && npm run lint:prettier",
-    "lint:eslint": "eslint . --cache",
-    "lint:eslint:fix": "npm run eslint -- --fix",
+    "lint:eslint": "eslint --cache",
+    "lint:eslint:fix": "npm run lint:eslint -- --fix",
     "lint:prettier": "prettier --check .",
     "lint:prettier:fix": "prettier --write .",
     "tap": "tap run \"test/**/test-*.js\"",
@@ -26,7 +27,7 @@
   "author": "James M Snell <jasnell@gmail.com> (http://jasnell.me)",
   "repository": {
     "type": "git",
-    "url": "https://github.com/nodejs/citgm"
+    "url": "git+https://github.com/nodejs/citgm.git"
   },
   "bugs": {
     "url": "https://github.com/nodejs/citgm/issues",
@@ -34,41 +35,39 @@
   },
   "license": "MIT",
   "dependencies": {
+    "@npmcli/package-json": "^8.0.0",
     "async": "^3.2.6",
-    "bl": "^6.0.16",
-    "chalk": "^5.4.0",
+    "bl": "^7.0.12",
+    "chalk": "^6.0.0",
     "columnify": "^1.6.0",
-    "execa": "^9.5.2",
-    "lodash": "^4.17.21",
+    "execa": "^10.0.1",
     "normalize-git-url": "^3.0.2",
-    "npm-package-arg": "^12.0.1",
+    "npm-package-arg": "^14.0.0",
     "npm-which": "^3.0.1",
-    "pnpm": "^9.15.1",
-    "read-package-json": "^7.0.1",
+    "pnpm": "^11.24.0",
     "root-check": "^2.0.0",
-    "semver": "^7.6.3",
-    "strip-ansi": "^7.1.0",
-    "supports-color": "^10.0.0",
-    "tar": "^7.4.3",
-    "uid-number": "0.0.6",
-    "undici": "^6.21.0",
-    "which": "^5.0.0",
-    "winston": "^3.17.0",
-    "xml-sanitizer": "^2.0.2",
+    "semver": "^7.8.5",
+    "strip-ansi": "^7.2.0",
+    "supports-color": "^11.0.0",
+    "tar": "^7.5.22",
+    "undici": "^8.10.0",
+    "which": "^7.0.0",
+    "winston": "^3.19.0",
+    "xml-sanitizer": "^3.0.0",
     "xmlbuilder": "^15.1.1",
-    "yargs": "^17.7.2",
+    "yargs": "^18.1.0",
     "yarn": "^1.22.22"
   },
   "devDependencies": {
-    "@eslint/js": "^9.17.0",
-    "ansi-regex": "^6.1.0",
-    "eslint": "^9.17.0",
-    "eslint-config-prettier": "^9.1.0",
-    "globals": "^15.14.0",
-    "prettier": "^3.4.2",
+    "@eslint/js": "^10.0.1",
+    "ansi-regex": "^6.3.0",
+    "eslint": "^10.9.1",
+    "eslint-config-prettier": "^10.1.8",
+    "globals": "^17.11.0",
+    "prettier": "^3.9.6",
     "string-to-stream": "^3.0.1",
-    "tap": "^20.0.3",
-    "tap-parser": "^17.0.0",
+    "tap": "^21.7.5",
+    "tap-parser": "^18.3.4",
     "xml2js": "^0.6.2"
   },
   "prettier": {
@@ -89,6 +88,6 @@
     "allow-incomplete-coverage": true
   },
   "engines": {
-    "node": "18.x || 20.x || 21.x || 22.x"
+    "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
   }
 }

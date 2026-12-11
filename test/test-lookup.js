@@ -91,7 +91,10 @@ test('lookup[getLookupTable]:', (t) => {
   });
   t.ok(table, 'table should exist');
   t.ok(table.lodash, 'lodash should be in the table');
-  t.ok(table.weak.maintainers, 'weak should contain a maintainers parameter');
+  t.ok(
+    table.undici.maintainers,
+    'undici should contain a maintainers parameter'
+  );
   t.end();
 });
 
@@ -245,7 +248,7 @@ test('lookup: module in table with scripts', (t) => {
 });
 
 test('lookup: module in table with useGitClone', (t) => {
-  t.plan(2);
+  t.plan(3);
   const context = {
     lookup: null,
     module: parsePackageArg('lodash'),
@@ -269,6 +272,7 @@ test('lookup: module in table with useGitClone', (t) => {
     'raw should be a git URL if useGitClone is true'
   );
   t.equal(context.module.ref, 'v1.2.3');
+  t.strictSame(context.module.submodules, ['test/fixtures']);
   t.end();
 });
 
