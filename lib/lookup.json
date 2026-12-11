@@ -448,6 +448,7 @@
   "yeoman-generator": {
     "prefix": "v",
     "flaky": ["ppc", "rhel"],
+    "skip": ["aix", "s390"],
     "expectFail": "fips",
     "maintainers": ["SBoudrias", "sindresorhus"]
   }
