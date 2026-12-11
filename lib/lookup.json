@@ -450,6 +450,6 @@
     "flaky": ["ppc", "rhel"],
     "skip": ["aix", "s390"],
     "expectFail": "fips",
-    "maintainers": ["SBoudrias", "sindresorhus"]
+    "maintainers": ["SBoudrias", "sindresorhus", "mshima", "ulisesgascon"]
   }
 }
