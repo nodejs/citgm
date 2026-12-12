@@ -200,7 +200,6 @@
   "gulp": {
     "prefix": "v",
     "flaky": ["ppc", "rhel"],
-    "skip": ["win32", "darwin"],
     "maintainers": ["yocontra", "phated"]
   },
   "iconv": {
