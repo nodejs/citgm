@@ -36,28 +36,31 @@ jobs:
           - ubuntu-latest
           - windows-latest
         node-version:
-          - 18.x
-          - 20.x
-          - 22.x
-          - 23.x
+          - 22
+          - 24
+          - 26
+          - 27
+          - 28-nightly
 
     runs-on: ${{ matrix.os }}
 
     steps:
       - name: Checkout code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: ${{ github.event.inputs.repository }}
           ref: ${{ github.event.inputs.ref }}
           show-progress: false
 
       - name: Use Node.js ${{ matrix.node-version }}
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: ${{ matrix.node-version }}
+          check-latest: true
+          allow-alpha: true
 
       - name: Install packages
-        run: npm install
+        run: npm ci
 
       - name: Run CITGM
         run: node bin/citgm.js ${{ github.event.inputs.module }}

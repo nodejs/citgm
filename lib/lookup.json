@@ -1,30 +1,20 @@
 {
   "@babel/core": {
+    "envVar": { "CITGM": true },
     "maintainers": ["nicolo-ribaudo", "JLHwung", "liuxingbaoyu"],
     "prefix": "v",
     "yarn": true,
     "scripts": ["build", "test-only"],
-    "skip": ["aix", "ppc", "s390", "win32"]
-  },
-  "@clinic/bubbleprof": {
-    "maintainers": ["mcollina", "rafaelgss"],
-    "prefix": "v",
-    "flaky": true
-  },
-  "@clinic/doctor": {
-    "maintainers": ["mcollina", "rafaelgss"],
-    "prefix": "v",
-    "flaky": true
-  },
-  "@clinic/flame": {
-    "maintainers": ["mcollina", "rafaelgss"],
-    "prefix": "v",
-    "flaky": true
+    "skip": ["aix", "ppc", "win32"]
   },
   "@hapi/shot": {
     "maintainers": "cjihrig",
     "head": true,
     "prefix": "v"
+  },
+  "@prometheus-io/client": {
+    "prefix": "v",
+    "maintainers": ["jdmarshall", "zbjornson"]
   },
   "@yarnpkg/cli": {
     "envVar": { "TEST_IGNORE_TIMEOUT_FAILURES": true },
@@ -46,13 +36,17 @@
   "JSONStream": {
     "prefix": "v",
     "skip": "win32",
-    "maintainers": "dominictarr"
+    "maintainers": "dominictarr",
+    "envVar": {
+      "npm_config_allow_git": "all"
+    }
   },
   "ava": {
     "prefix": "v",
     "skip": ["ppc", "win32", "x86", "rhel", "aix", "ia32"],
     "maintainers": ["sindresorhus", "novemberborn"],
-    "timeout": 600000
+    "timeout": 600000,
+    "pnpm": true
   },
   "bcrypt": {
     "prefix": "v",
@@ -62,7 +56,8 @@
   "binary-split": {
     "prefix": "v",
     "flaky": "win32",
-    "maintainers": ["maxogden", "mourner"]
+    "repo": "https://github.com/max-mapper/binary-split",
+    "maintainers": ["mourner"]
   },
   "bl": {
     "prefix": "v",
@@ -76,8 +71,7 @@
     "skip": ["win32", "aix"]
   },
   "body-parser": {
-    "flaky": "aix",
-    "maintainers": "dougwilson"
+    "maintainers": ["jonchurch", "UlisesGascon"]
   },
   "browserify": {
     "expectFail": "fips",
@@ -93,16 +87,10 @@
     "maintainers": ["matthewmueller", "jugglinmike"],
     "scripts": ["test:vi"]
   },
-  "clinic": {
-    "maintainers": "mcollina",
-    "flaky": ["rhel"],
-    "prefix": "v",
-    "skip": ["aix", "darwin", "win32"]
-  },
   "coffeescript": {
+    "head": true,
     "maintainers": ["jashkenas", "GeoffreyBooth"],
-    "comment": "https://github.com/jashkenas/coffeescript/pull/5478 may fix the test failures",
-    "skip": [true, "rhel", "aix"]
+    "skip": ["aix"]
   },
   "commander": {
     "prefix": "v",
@@ -114,7 +102,7 @@
   },
   "crc32-stream": {
     "maintainers": "ctalkington",
-    "skip": "win32"
+    "skip": ["win32", ">24"]
   },
   "csv-parser": {
     "flaky": "win32",
@@ -153,10 +141,9 @@
   },
   "eslint": {
     "prefix": "v",
-    "flaky": ["s390", "ubuntu"],
-    "skip": true,
     "expectFail": "fips",
-    "maintainers": ["nzakas", "mysticatea", "not-an-aardvark"],
+    "skip": ["aix", "win32"],
+    "maintainers": ["nzakas", "fasttime", "mdjermanovic"],
     "comment": "Skipped because libX11 is required for headless Chrome"
   },
   "esprima": {
@@ -165,16 +152,24 @@
     "skip": ["win32"]
   },
   "express": {
-    "maintainers": ["wesleytodd", "ulisesgascon", "sheplu"]
+    "maintainers": [
+      "wesleytodd",
+      "ulisesgascon",
+      "sheplu",
+      "bjohansebas",
+      "Phillip9587"
+    ]
   },
   "express-session": {
     "prefix": "v",
-    "maintainers": "dougwilson"
+    "maintainers": "ulisesGascon",
+    "head": true,
+    "skip": "win32"
   },
   "fastify": {
     "maintainers": ["mcollina"],
     "prefix": "v",
-    "skip": ["s390x", "aix"],
+    "skip": "aix",
     "scripts": ["citgm"]
   },
   "flush-write-stream": {
@@ -192,10 +187,10 @@
   },
   "glob": {
     "prefix": "v",
-    "flaky": ["win32"],
+    "flaky": ["win32", "aix"],
     "expectFail": "fips",
     "maintainers": "isaacs",
-    "skip": true
+    "skip": ["win32", "darwin"]
   },
   "got": {
     "maintainers": ["sindresorhus"],
@@ -206,13 +201,7 @@
     "prefix": "v",
     "flaky": ["ppc", "rhel"],
     "skip": ["win32", "darwin"],
-    "maintainers": "contra"
-  },
-  "gulp-util": {
-    "prefix": "v",
-    "flaky": "rhel",
-    "maintainers": "contra",
-    "skip": "win32"
+    "maintainers": ["yocontra", "phated"]
   },
   "iconv": {
     "prefix": "v",
@@ -223,7 +212,7 @@
   "import-in-the-middle": {
     "prefix": "v",
     "skip": "win32",
-    "maintainers": ["bengl", "Qard"]
+    "maintainers": ["bengl", "BridgeAR"]
   },
   "inherits": {
     "prefix": "v",
@@ -232,7 +221,7 @@
   },
   "is-core-module": {
     "prefix": "v",
-    "skip": "win32",
+    "skip": ["win32", "s390"],
     "maintainers": "ljharb",
     "scripts": ["tests-only"]
   },
@@ -256,8 +245,7 @@
     "prefix": "v",
     "scripts": ["test", "tap:node"],
     "envVar": { "CITGM": true },
-    "skip": ["aix"],
-    "comment": "esbuild doesn't support aix"
+    "skip": ["<20", "win32"]
   },
   "jquery": {
     "skip": "win32",
@@ -275,16 +263,9 @@
     "maintainers": ["ralphtheninja", "vweevers"],
     "skip": ["win32", "s390"]
   },
-  "leveldown": {
-    "head": true,
-    "useGitClone": true,
-    "skip": ["ppc", "s390"],
-    "tags": "native",
-    "maintainers": ["ralphtheninja", "vweevers"]
-  },
   "lodash": {
     "expectFail": "fips",
-    "maintainers": "jdalton"
+    "maintainers": ["jdalton", "UlisesGascon", "ljharb", "falsyvalues"]
   },
   "lru-cache": {
     "envVar": { "TAP_TIMEOUT": "300" },
@@ -311,9 +292,7 @@
   },
   "multer": {
     "prefix": "v",
-    "skip": "win32",
-    "maintainers": "linusu",
-    "flaky": ["darwin"]
+    "maintainers": ["linusu", "ulisesgascon"]
   },
   "nan": {
     "maintainers": ["nodejs/addon-api"],
@@ -321,7 +300,7 @@
     "scripts": ["rebuild-tests", "test"],
     "tags": "native",
     "head": true,
-    "skip": ["win32", "aix", "s390x"],
+    "skip": "win32",
     "comment": "Skipped while a proper solution is found"
   },
   "node-gyp": {
@@ -332,9 +311,10 @@
     "head": true
   },
   "on-finished": {
-    "maintainers": "wesleytodd"
+    "maintainers": ["wesleytodd", "UlisesGascon", "Phillip9587"]
   },
   "path-to-regexp": {
+    "envVar": { "CITGM": true },
     "prefix": "v",
     "maintainers": "blakeembrey",
     "skip": ["aix"]
@@ -342,22 +322,13 @@
   "pino": {
     "prefix": "v",
     "maintainers": "mcollina",
-    "skip": ["aix", "s390x"]
-  },
-  "prom-client": {
-    "prefix": "v",
-    "maintainers": ["siimon", "zbjornson", "SimenB"],
-    "head": true
+    "scripts": ["test-ci"],
+    "skip": "aix"
   },
   "pumpify": {
     "prefix": "v",
     "maintainers": "mafintosh",
     "skip": "win32"
-  },
-  "q": {
-    "prefix": "v",
-    "maintainers": "kriskowal",
-    "skip": ["win32", ">=21"]
   },
   "readable-stream": {
     "prefix": "v",
@@ -390,7 +361,7 @@
     "timeout": 300000
   },
   "serialport": {
-    "skip": ["ppc", "s390x"],
+    "skip": ["ppc", "s390x", "win32-arm64"],
     "head": true,
     "tags": "native",
     "maintainers": "reconbot"
@@ -400,13 +371,6 @@
     "maintainers": "mcollina",
     "head": true
   },
-  "sqlite3": {
-    "prefix": "v",
-    "tags": "native",
-    "flaky": "ppc",
-    "maintainers": "koistya",
-    "skip": "win32"
-  },
   "tape": {
     "head": true,
     "prefix": "v",
@@ -415,8 +379,6 @@
     "maintainers": "ljharb"
   },
   "thread-sleep": {
-    "install": ["install", "--build-from-source"],
-    "tags": "native",
     "maintainers": ["forbeslindesay", "timothygu"],
     "flaky": true
   },
@@ -440,8 +402,30 @@
   },
   "undici": {
     "prefix": "v",
+    "useGitClone": true,
+    "timeout": 900000,
+    "submodules": ["test/fixtures/cache-tests"],
+    "envVar": { "CITGM": true },
+    "scripts": [
+      "generate-pem",
+      "test:unit",
+      "test:fetch",
+      "test:node-fetch",
+      "test:infra",
+      "test:cache",
+      "test:cache-interceptor",
+      "test:interceptors",
+      "test:cookies",
+      "test:eventsource",
+      "test:subresource-integrity",
+      "test:websocket",
+      "test:node-test",
+      "test:cache-tests",
+      "test:jest",
+      "test:typescript"
+    ],
     "maintainers": ["mcollina", "ronag"],
-    "timeout": 900000
+    "comment": "run the default test suite without WPT; skip a few tests that are too dependent on the network"
   },
   "uuid": {
     "prefix": "v",
@@ -459,11 +443,6 @@
     "maintainers": "substack",
     "skip": ["win32", "darwin"]
   },
-  "weak": {
-    "head": true,
-    "maintainers": "tootallnate",
-    "tags": "native"
-  },
   "ws": {
     "expectFail": "fips",
     "maintainers": ["einaros", "3rd-Eden", "lpinca"],
@@ -472,8 +451,8 @@
   "yeoman-generator": {
     "prefix": "v",
     "flaky": ["ppc", "rhel"],
-    "skip": [">=21"],
+    "skip": ["aix", "s390"],
     "expectFail": "fips",
-    "maintainers": ["SBoudrias", "sindresorhus"]
+    "maintainers": ["SBoudrias", "sindresorhus", "mshima", "ulisesgascon"]
   }
 }
