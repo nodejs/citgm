@@ -1,5 +1,37 @@
 # Changelog
 
+## [10.0.5](https://github.com/nodejs/citgm/compare/v10.0.4...v10.0.5) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** apply npm audit fix ([#1253](https://github.com/nodejs/citgm/issues/1253)) ([81aa8f5](https://github.com/nodejs/citgm/commit/81aa8f5902155a68a6181ab3e85cb520e186658f))
+* moving example for citgm-all to citgm-all.js file ([abd1d01](https://github.com/nodejs/citgm/commit/abd1d01ba23ac6c72139c8f2b88c0d8a2b5cff05))
+* remove aix flaky tests on body-parser ([#1224](https://github.com/nodejs/citgm/issues/1224)) ([a985d4f](https://github.com/nodejs/citgm/commit/a985d4f2c71f7fa302501b9051b43588356698ea))
+* removing deprecated and unused library uid-number ([#1237](https://github.com/nodejs/citgm/issues/1237)) ([c760390](https://github.com/nodejs/citgm/commit/c7603907984443ff512c704f49246074ec8507eb))
+
+
+### Lookup Updates
+
+* add CITGM env for path-to-regexp ([#1218](https://github.com/nodejs/citgm/issues/1218)) ([ad69daa](https://github.com/nodejs/citgm/commit/ad69daa0e96be4fffc0b2af50b295838e33f9824))
+* add platform-specific skips for yeoman-generator ([#1242](https://github.com/nodejs/citgm/issues/1242)) ([560bc4b](https://github.com/nodejs/citgm/commit/560bc4ba9cd6b07e9f5116eb1e07e8f9e7861254))
+* allow git for JSONStream ([#1158](https://github.com/nodejs/citgm/issues/1158)) ([886ebd8](https://github.com/nodejs/citgm/commit/886ebd8e27f1304fa5de5b28ec54f40fa2beed1c))
+* change ava to pnpm package manager ([#1215](https://github.com/nodejs/citgm/issues/1215)) ([443bdd4](https://github.com/nodejs/citgm/commit/443bdd458236be6840d1087b6f09e9ec1646d01d))
+* migrate prom-client to @prometheus-io/client ([#1217](https://github.com/nodejs/citgm/issues/1217)) ([7005bf1](https://github.com/nodejs/citgm/commit/7005bf1996cc997c978e1755eece4e27c5a3a9a2))
+* re-enable CoffeeScript on Windows ([#1219](https://github.com/nodejs/citgm/issues/1219)) ([069bc5e](https://github.com/nodejs/citgm/commit/069bc5e89723031ec4bae6dcbef480007b573c4a))
+* replace coffeescript skip:true with platform-specific skips ([#1209](https://github.com/nodejs/citgm/issues/1209)) ([b4fce12](https://github.com/nodejs/citgm/commit/b4fce12169b59e68138e3bc4e9014e69e2f451f5))
+* replace eslint skip with platform-specific skips ([#1162](https://github.com/nodejs/citgm/issues/1162)) ([7b44ab7](https://github.com/nodejs/citgm/commit/7b44ab7cf051c8c853bd31701c901fd86421ad4a))
+* set script for `pino` ([#1083](https://github.com/nodejs/citgm/issues/1083)) ([72dd495](https://github.com/nodejs/citgm/commit/72dd49500f25e5b81d5ca476fb537e8c210cf682))
+* skip &gt;24 for crc32-stream ([#1211](https://github.com/nodejs/citgm/issues/1211)) ([f967b75](https://github.com/nodejs/citgm/commit/f967b758e7e59f46bc44e5c09c35f327551b124f))
+* skip win32 for express-session ([#1198](https://github.com/nodejs/citgm/issues/1198)) ([09cae90](https://github.com/nodejs/citgm/commit/09cae90a3c32e9dd2e46166339b9a4b1510c6065))
+* skip win32-arm64 for serialport ([#1221](https://github.com/nodejs/citgm/issues/1221)) ([e29d66a](https://github.com/nodejs/citgm/commit/e29d66afcdcfd04c4a3f57d5d8ef38cb7bc2be9a))
+* unskip s390 from babel ([#1177](https://github.com/nodejs/citgm/issues/1177)) ([147e8d8](https://github.com/nodejs/citgm/commit/147e8d87d927022d2a4d9c1c6cac4e33f1773556))
+* update eslint maintainers ([#1214](https://github.com/nodejs/citgm/issues/1214)) ([2f3ea20](https://github.com/nodejs/citgm/commit/2f3ea202da4dece245cc9ceec445a33e384de427))
+* update gulp maintainers ([#1239](https://github.com/nodejs/citgm/issues/1239)) ([d4f3d8c](https://github.com/nodejs/citgm/commit/d4f3d8ca9d26feaeb92da8eac279e59ffd187fe2))
+* update import-in-the-middle maintainer ([#1247](https://github.com/nodejs/citgm/issues/1247)) ([4c36f63](https://github.com/nodejs/citgm/commit/4c36f632b99ed805dc7649d69a083068765c9276))
+* update lodash maintainers ([#1104](https://github.com/nodejs/citgm/issues/1104)) ([c31531d](https://github.com/nodejs/citgm/commit/c31531d5ad81c31d7c076056129d63a940035292))
+* update multer maintainers and remove skip and flaky properties ([#1096](https://github.com/nodejs/citgm/issues/1096)) ([22db6ec](https://github.com/nodejs/citgm/commit/22db6ec14d668a04f371871f9dfa99d8d59b3ce0))
+
 ## [10.0.4](https://github.com/nodejs/citgm/compare/v10.0.3...v10.0.4) (2026-10-12)
 
 
