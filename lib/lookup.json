@@ -403,6 +403,7 @@
   "undici": {
     "prefix": "v",
     "useGitClone": true,
+    "timeout": 900000,
     "submodules": ["test/fixtures/cache-tests"],
     "envVar": { "CITGM": true },
     "scripts": [
