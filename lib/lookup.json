@@ -45,7 +45,8 @@
     "prefix": "v",
     "skip": ["ppc", "win32", "x86", "rhel", "aix", "ia32"],
     "maintainers": ["sindresorhus", "novemberborn"],
-    "timeout": 600000
+    "timeout": 600000,
+    "pnpm": true
   },
   "bcrypt": {
     "prefix": "v",
@@ -89,7 +90,7 @@
   "coffeescript": {
     "head": true,
     "maintainers": ["jashkenas", "GeoffreyBooth"],
-    "skip": ["win32", "aix"]
+    "skip": ["aix"]
   },
   "commander": {
     "prefix": "v",
@@ -140,9 +141,8 @@
   },
   "eslint": {
     "prefix": "v",
-    "flaky": ["s390", "ubuntu"],
-    "skip": true,
     "expectFail": "fips",
+    "skip": ["aix", "win32"],
     "maintainers": ["nzakas", "fasttime", "mdjermanovic"],
     "comment": "Skipped because libX11 is required for headless Chrome"
   },
@@ -163,7 +163,8 @@
   "express-session": {
     "prefix": "v",
     "maintainers": "ulisesGascon",
-    "head": true
+    "head": true,
+    "skip": "win32"
   },
   "fastify": {
     "maintainers": ["mcollina"],
@@ -291,9 +292,7 @@
   },
   "multer": {
     "prefix": "v",
-    "skip": "win32",
-    "maintainers": ["LinusU", "UlisesGascon"],
-    "flaky": ["darwin"]
+    "maintainers": ["linusu", "ulisesgascon"]
   },
   "nan": {
     "maintainers": ["nodejs/addon-api"],
@@ -323,6 +322,7 @@
   "pino": {
     "prefix": "v",
     "maintainers": "mcollina",
+    "scripts": ["test-ci"],
     "skip": "aix"
   },
   "pumpify": {
@@ -361,7 +361,7 @@
     "timeout": 300000
   },
   "serialport": {
-    "skip": ["ppc", "s390x"],
+    "skip": ["ppc", "s390x", "win32-arm64"],
     "head": true,
     "tags": "native",
     "maintainers": "reconbot"
@@ -450,8 +450,8 @@
   "yeoman-generator": {
     "prefix": "v",
     "flaky": ["ppc", "rhel"],
-    "skip": [">=21"],
+    "skip": ["aix", "s390"],
     "expectFail": "fips",
-    "maintainers": ["SBoudrias", "sindresorhus"]
+    "maintainers": ["SBoudrias", "sindresorhus", "mshima", "ulisesgascon"]
   }
 }
