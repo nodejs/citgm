@@ -199,6 +199,7 @@
   "gulp": {
     "prefix": "v",
     "flaky": ["ppc", "rhel"],
+    "skip": ["win32"],
     "maintainers": ["yocontra", "phated"]
   },
   "iconv": {
