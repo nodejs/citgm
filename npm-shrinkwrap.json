@@ -21,7 +21,6 @@
         "pnpm": "^11.24.0",
         "root-check": "^2.0.0",
         "semver": "^7.8.5",
-        "strip-ansi": "^7.2.0",
         "supports-color": "^11.0.0",
         "tar": "^7.5.22",
         "undici": "^8.10.0",
