@@ -315,6 +315,19 @@ npm install -g nyc
 
 </details>
 
+## CITGM admins
+
+The following team members are CITGM admins. They have access to manage the
+CITGM Jenkins CI jobs:
+
+<!-- ncu-team-sync.team(nodejs/citgm-admins) -->
+
+* [@BethGriggs](https://github.com/BethGriggs) - Beth Griggs
+* [@richardlau](https://github.com/richardlau) - Richard Lau
+* [@targos](https://github.com/targos) - Michaël Zasso
+
+<!-- ncu-team-sync end -->
+
 ## Contributors
 
 - as listed in <https://github.com/nodejs/citgm/blob/HEAD/AUTHORS>
