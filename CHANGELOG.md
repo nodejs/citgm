@@ -1,5 +1,12 @@
 # Changelog
 
+## [10.0.6](https://github.com/nodejs/citgm/compare/v10.0.5...v10.0.6) (2026-12-22)
+
+
+### Lookup Updates
+
+* unskip yeoman-generator ([#1269](https://github.com/nodejs/citgm/issues/1269)) ([81861c7](https://github.com/nodejs/citgm/commit/81861c75ad0676704b3be3de72e422645a75b69b))
+
 ## [10.0.5](https://github.com/nodejs/citgm/compare/v10.0.4...v10.0.5) (2026-12-14)
 
 
