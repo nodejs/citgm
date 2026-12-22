@@ -346,7 +346,6 @@
     "scripts": ["test -- --timeout 30000"]
   },
   "sax": {
-    "skip": "win32",
     "prefix": "v",
     "expectFail": "fips",
     "maintainers": "isaacs"
