@@ -317,7 +317,8 @@
     "envVar": { "CITGM": true },
     "prefix": "v",
     "maintainers": "blakeembrey",
-    "skip": ["aix"]
+    "skip": ["aix"],
+    "stripAnsi": true
   },
   "pino": {
     "prefix": "v",
