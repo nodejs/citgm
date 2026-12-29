@@ -314,7 +314,10 @@
     "maintainers": ["wesleytodd", "UlisesGascon", "Phillip9587"]
   },
   "path-to-regexp": {
-    "envVar": { "CITGM": true },
+    "envVar": {
+      "CITGM": true,
+      "NO_COLOR": "1"
+    },
     "prefix": "v",
     "maintainers": "blakeembrey",
     "skip": ["aix"]
