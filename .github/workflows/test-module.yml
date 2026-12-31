@@ -60,7 +60,7 @@ jobs:
           allow-alpha: true
 
       - name: Install packages
-        run: npm ci
+        run: npm install
 
       - name: Run CITGM
         run: node bin/citgm.js ${{ github.event.inputs.module }}
